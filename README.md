@@ -125,3 +125,7 @@ The report has the full reference list.
 ## Author
 
 Praveen Deepak Koripalli, Department of Electrical Engineering, IIT Patna
+
+## License
+
+Released under the [MIT License](LICENSE).
