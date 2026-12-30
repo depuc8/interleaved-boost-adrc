@@ -1,0 +1,22 @@
+# MATLAB / Simulink generated files
+slprj/
+sccprj/
+codegen/
+*.slxc
+*.slx.autosave
+*.slx.original
+*.slx.r20*
+*.mdl.autosave
+*.asv
+*.m~
+*.mex*
+*.mat
+
+# Office and OS clutter
+~$*
+.~lock.*
+.DS_Store
+Thumbs.db
+
+# Local-only documents
+/private/
